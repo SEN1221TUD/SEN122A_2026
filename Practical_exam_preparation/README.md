@@ -6,7 +6,7 @@ The practical exam aims to assess your hands-on Machine Learning skills, not you
 - Documentation of the **most important libraries** used during the course: pandas and biogeme.<br>
 
 To familiarise yourself with the **documentation hub**, you can already download it and have a look:
-* Click on this [link](https://github.com/SEN1221TUD/Documentation-hub/archive/refs/heads/main.zip) to download the zip file directly, or browse to the documentation [repository](https://github.com/SEN1221TUD/Documentation-hub).
+* Click on this [link](https://github.com/SEN1221TUD/Documentation-hub/archive/refs/heads/main.zip) to download the zip file directly, or browse to the documentation [repository](https://github.com/SEN1221TUD/Documentation-hub-2026).
 * Unzip the repo file
 * Open the folder and **double-click** on the file named index.html
 * The landing page will open in your browser (Chrome)
