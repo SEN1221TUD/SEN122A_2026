@@ -32,4 +32,4 @@ The lab sessions and answers will be available on the following dates:
 |:----:|:-----------:|:--------------------------------:|:------------------------------------------:|
 | 47 | Lab 1 | ✅ [Available](https://github.com/SEN1221TUD/SEN122A_2026/tree/main/Lab_sessions/Lab_session_01) | ✅ [Available](https://github.com/SEN1221TUD/SEN122A_2026/tree/main/Lab_sessions/Lab_session_01) |
 | 48 | Lab 2 | ✅ [Available](https://github.com/SEN1221TUD/SEN122A_2026/tree/main/Lab_sessions/Lab_session_02) | ✅ [Available](https://github.com/SEN1221TUD/SEN122A_2026/tree/main/Lab_sessions/Lab_session_02) |
-| 49 | Lab 3 | ✅ [Available](https://github.com/SEN1221TUD/SEN122A_2026/tree/main/Lab_sessions/Lab_session_03) | ⏳ 03-12-2026 09:00 |
+| 49 | Lab 3 | ✅ [Available](https://github.com/SEN1221TUD/SEN122A_2026/tree/main/Lab_sessions/Lab_session_03) | ✅ [Available](https://github.com/SEN1221TUD/SEN122A_2026/tree/main/Lab_sessions/Lab_session_03)|
