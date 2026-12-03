@@ -12,6 +12,8 @@ ANS is used to collect your answers. Via the course's Brightspace page, you can 
 ### Documentation-hub
 The practical exam aims to assess your hands-on choice modelling skills, not your Python syntax knowledge. Therefore, we created a Documentation-hub. The documentation hub is a collection of useful resources that you can use during the practical exam. It contains:
 - All **Lab session notebooks with solutions** (in html format)
+- All **tutorial notebooks**  (in html format). It is especially useful to review **tutorial 0**. This tutorial contains the most common error messages and issues in Python, Pandas and Biogeme. This is useful when you encounter an error message during the exam and you are not sure how to fix it. 
+- Formula **cheat sheets** and Chi-square tables (in pdf format)
 - Documentation of the **most important libraries** used during the course: pandas and biogeme.<br>
 
 To familiarise yourself with the **documentation hub**, you can already download it and have a look:
