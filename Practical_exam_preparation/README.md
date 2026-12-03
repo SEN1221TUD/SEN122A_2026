@@ -28,5 +28,8 @@ During the lab sessions, we have used helper functions, such as `estimate_mnl()`
 ### Checklist
 To help you prepare for the exam, we provide a [checklist](preparation_checklist.md) of things you should be familiar with before the exam.
 
+### Practical exam instructions
+The practical exam will be held in the computer lab. Please read the [practical exam and resit instructions](practical_exam_instructions.md) for more information about the exam format and procedures.
+
 ### Toy datasets
 We also provide some toy datasets that allow you to practice with new datasets to see if you can apply the concepts and techniques learned in the course independently.
